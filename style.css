@@ -1,0 +1,460 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#f8fdf9;
+    color:#333;
+
+}
+/* ======BANNER PRINCIPAL======= */
+.banner{
+
+    position:relative;
+    height:600px;
+    overflow:hidden;
+
+}
+.banner .carousel-item img{
+
+    height:600px;
+    object-fit:cover;
+
+}
+/* SOMBREADO */
+.banner::after{
+
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:
+    rgba(0,0,0,0.55);
+
+}
+/* TEXTO DEL CARRUSEL */
+.banner-contenido{
+
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:
+    translate(-50%,-50%);
+    z-index:5;
+    color:white;
+    text-align:center;
+    width:80%;
+
+}
+.banner-contenido h1{
+
+    color:white;
+    font-size:60px;
+    font-weight:800;
+    text-shadow:
+    3px 3px 10px black;
+
+}
+.banner-contenido h2{
+
+    color:white;
+    font-size:35px;
+    margin-top:15px;
+    text-shadow:
+    2px 2px 8px black;
+
+}
+.banner-contenido p{
+
+    font-size:22px;
+    margin:25px auto;
+    max-width:700px;
+    text-shadow:
+    2px 2px 8px black;
+
+}
+
+.banner-contenido .btn{
+
+    font-size:18px;
+    padding:14px 35px;
+    border-radius:30px;
+
+}
+@media(max-width:768px){
+
+    .banner,
+.banner .carousel-item img{
+
+height:450px;
+
+}
+.banner-contenido h1{
+
+font-size:38px;
+
+}
+.banner-contenido h2{
+
+font-size:25px;
+
+}
+.banner-contenido p{
+
+font-size:16px;
+}
+}
+/* ======NAVBAR===== */
+.navbar{
+
+    padding:15px 0;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+
+}
+.navbar-brand{
+
+    font-size:24px;
+    font-weight:bold;
+
+}
+.nav-link{
+
+    font-size:17px;
+    margin-left:15px;
+    transition:0.3s;
+
+}
+.nav-link:hover{
+
+    color:#d4ffd4 !important;
+
+}
+/* ==========================
+   HEADER / NAVBAR
+========================== */
+.navbar{
+
+    background-color:#4847AD !important;
+    padding:15px 0;
+    box-shadow:0 3px 10px rgba(0,0,0,0.20);
+
+}
+.navbar-brand{
+
+    color:white !important;
+    font-size:24px;
+    font-weight:bold;
+
+}
+.nav-link{
+
+    color:white !important;
+    font-size:17px;
+    margin-left:15px;
+    transition:0.3s;
+
+}
+.nav-link:hover{
+
+    color:#dcdcff !important;
+
+}
+/* ===========SECCION HERO===== */
+.hero{
+
+    padding:80px 0;
+    background:linear-gradient(
+        rgba(0,128,0,0.08),
+        rgba(255,255,255,0.9)
+    );
+
+}
+.hero h1{
+
+    font-size:45px;
+    font-weight:700;
+    color:#4847AD;
+
+}
+.hero p{
+
+    font-size:20px;
+    line-height:1.7;
+
+}
+
+.hero img{
+
+    transition:0.5s;
+
+}
+
+.hero img:hover{
+
+    transform:scale(1.05);
+
+}
+/* ======TITULOS========= */
+h1{
+
+    color:#4847AD;
+    font-weight:bold;
+
+}
+
+h2{
+
+    color:#4847AD;
+    font-weight:bold;
+
+}
+/* ===============TARJETAS SERVICIOS=============== */
+.servicio{
+
+    border:none;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+    height:100%;
+
+}
+.servicio:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+}
+.icono{
+
+    font-size:45px;
+    color:#4847AD;
+    margin-bottom:15px;
+
+}
+/* ===== NOSOTROS========= */
+.nosotros-card{
+
+    border:none;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+
+}
+.nosotros-card:hover{
+
+    transform:scale(1.05);
+
+}
+/* ================GALERIA============= */
+.galeria-card{
+
+    border:none;
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.4s;
+
+}
+
+.galeria-card img{
+
+    height:250px;
+    object-fit:cover;
+    transition:0.5s;
+
+}
+
+.galeria-card:hover img{
+
+    transform:scale(1.1);
+
+}
+.galeria-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* =========== CONTACTO============= */
+.btn-farmacia{
+
+    background-color:#4847AD;
+    color:white;
+    border:none;
+    padding:12px 35px;
+    border-radius:30px;
+    font-size:18px;
+    transition:0.3s;
+
+}
+.btn-farmacia:hover{
+
+    background-color:#36358c;
+    color:white;
+    transform:scale(1.05);
+
+}
+
+.btn-success:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ========ICONOS DE REDES SOCIALES========== */
+.redes-sociales{
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:20px;
+
+}
+.redes-sociales a{
+
+    width:45px;
+    height:45px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    background-color:#4847AD;
+    color:white;
+    font-size:25px;
+    text-decoration:none;
+    transition:0.3s;
+
+}
+
+.redes-sociales a:hover{
+
+    transform:scale(1.15);
+
+    background-color:#36358c;
+
+}
+/* ===========CARRUSEL============= */
+#carouselFarmacia{
+
+    max-width:900px;
+    margin:auto;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+
+}
+
+#carouselFarmacia img{
+
+    height:320px;
+    object-fit:cover;
+
+}
+
+.carousel-caption{
+
+    background:rgba(0,0,0,0.45);
+    border-radius:10px;
+    padding:15px;
+
+}
+
+.carousel-caption h3{
+
+    color:white;
+    font-weight:bold;
+
+}
+.carousel-caption p{
+
+    color:white;
+
+}
+
+@media(max-width:768px){
+
+#carouselFarmacia img{
+
+    height:220px;
+
+}
+
+}
+/* ===============FOOTER=============== */
+footer{
+
+    background-color:#4847AD !important;
+    color:white;
+    margin-top:40px;
+    padding:20px;
+}
+footer p{
+
+    margin:0;
+    font-size:16px;
+}
+
+
+/* ============ANIMACIONES=============== */
+.card{
+
+    animation:aparecer 0.8s ease;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ==========RESPONSIVE============= */
+@media(max-width:768px){
+
+.hero{
+
+    text-align:center;
+
+}
+
+.hero h1{
+
+    font-size:35px;
+
+}
+
+.hero img{
+
+    margin-top:30px;
+
+}
+
+.carousel img{
+
+    height:250px;
+
+}
+.nav-link{
+
+    margin-left:0;
+}
+}
